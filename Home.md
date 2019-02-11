@@ -46,11 +46,13 @@ Each of the supported sup-services is described in detail below.
                        "description": "A unique identifier for the DB." 
                      }
                  } 
-}</td>
+}</code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>{ "db": "myPlatformData" }</td>
+                                    <td><pre>
+                                        <code>
+                                    { "db": "myPlatformData" }</code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
