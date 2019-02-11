@@ -10,3 +10,14 @@ The data collected from the various IoT platforms, are stored in a distributed m
 | Sub-services |  /createDB  	<br /> /createTable <br /> /select <br /> /insert <br /> /update <br /> /delete
 |
 
+
+Each of the supported sup-services is described in detail below.
+
+
+
+| /createDB |
+| -------- |
+| Creates a new database     |
+| Input    |test|
+
+
