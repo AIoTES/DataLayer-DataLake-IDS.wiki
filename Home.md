@@ -40,11 +40,11 @@ Each of the supported sup-services is described in detail below.
 { 
    "type": "object", 
    "properties": { 
-                    "db": { 
-                       "type": "string", 
-                       "description": "A unique identifier for the DB." 
-                     }
-                 } 
+        "db": { 
+            "type": "string", 
+            "description": "A unique identifier for the DB." 
+         }
+    } 
 }
                                     </code></pre></td>
                                 </tr>
@@ -73,7 +73,17 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td>{ "type": "object", "properties": { "message": { "type": "string", "description": "A success or error message." } } }</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "message": { 
+            "type": "string", 
+            "description": "A success or error message."
+         }
+     }
+}
+                                    </code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
