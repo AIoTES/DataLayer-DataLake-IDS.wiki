@@ -49,6 +49,29 @@ Each of the supported sup-services is described in detail below.
             </tbody>
         </table>
     </tr>
+    <tr>
+        <table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td>{ "type": "object", "properties": { "message": { "type": "string", "description": "A success or error message." } } }</td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td>{ "message": "The database was created successfully." }</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </tr>
 </tbody>
 </table>
 
