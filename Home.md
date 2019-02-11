@@ -1,0 +1,8 @@
+# Independent Data Storage
+The data collected from the various IoT platforms, are stored in a distributed manner, where the data of each platform and deployment site are stored to its own database, while for those platforms that do not provide data storage services, the ACTIVAGE independent data storage is used. This ensures that all data are stored in online databases, following the relevant requirements of the DSs. Here are the services provided by the Independent Data Storage component:
+
+
+| Attribute | Value |
+| -------- | -------- |
+| Base URL     | /independentStorage     |
+
