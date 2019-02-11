@@ -38,11 +38,15 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON schema</td>
                                     <td><pre>
                                         <code>
-                                        { 
-                                            "type": "object", "properties": 
-                                                                { "db": { "type": "string", "description": "A unique identifier for the DB." }
-                                                                } 
-                                        }</td>
+{ 
+   "type": "object", 
+   "properties": { 
+                    "db": { 
+                       "type": "string", 
+                       "description": "A unique identifier for the DB." 
+                     }
+                 } 
+}</td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
