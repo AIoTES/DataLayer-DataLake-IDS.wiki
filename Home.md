@@ -31,7 +31,16 @@ Each of the supported sup-services is described in detail below.
             <tbody>
                 <tr>
                     <td>Input</td>
-                    <td>JSON Schema</td>
+                    <table>
+                        <tbody>
+                            <tr>
+                                <td>JSON schema</td>
+                            </tr>
+                            <tr>
+                                <td>JSON example</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </tr>
             </tbody>
         </table>
