@@ -27,7 +27,7 @@ Each of the supported sup-services is described in detail below.
     </tr>
 
     <tr>
-        <table>
+        <td><table>
             <tbody>
                 <tr>
                     <td>Input</td>
@@ -47,10 +47,10 @@ Each of the supported sup-services is described in detail below.
                     </td>
                 </tr>
             </tbody>
-        </table>
+        </table></td>
     </tr>
     <tr>
-        <table>
+        <td><table>
             <tbody>
                 <tr>
                     <td>Output</td>
@@ -70,7 +70,7 @@ Each of the supported sup-services is described in detail below.
                     </td>
                 </tr>
             </tbody>
-        </table>
+        </table></td>
     </tr>
 </tbody>
 </table>
