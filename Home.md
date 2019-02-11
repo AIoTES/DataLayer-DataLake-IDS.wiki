@@ -240,7 +240,14 @@ Each of the supported sup-services is described in detail below.
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>{ "db": "myPlatformData", "table": "table1", "query": "SELECT ?d ?is ?id ?p ?idp ?dn ?m WHERE { GRAPH <http://devices> { ?d mdw:is ?is . ?d mdw:id ?id . ?d mdw:belongto ?p . ?d mdw:platformdevid ?ont . ?d mdw:name ?dn . ?d mdw:measuring ?m . } FILTER(?id=11>) . }" }</td>
+                                    <td>
+                                    <pre><code>
+{ 
+    "db": "myPlatformData", 
+    "table": "table1", 
+    "query":  "SELECT ?d ?is ?id ?p ?idp ?dn ?m WHERE { GRAPH <http://devices> { ?d mdw:is ?is . ?d mdw:id ?id . ?d mdw:belongto ?p . ?d mdw:platformdevid ?ont . ?d mdw:name ?dn . ?d mdw:measuring ?m . } FILTER(?id=11>) . }" 
+}
+                                     </code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
