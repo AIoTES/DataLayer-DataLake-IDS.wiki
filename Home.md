@@ -7,4 +7,6 @@ The data collected from the various IoT platforms, are stored in a distributed m
 | Base URL     | /independentStorage     |
 | Method     | POST     |
 | Headers      | Content-Type: application/json     |
+| Sub-services |   | /createDB     | 
+                   | /createTable     ||
 
