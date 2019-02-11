@@ -36,7 +36,13 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td><code class="prettyprint">var jsonObj ={ "type": "object", "properties": { "db": { "type": "string", "description": "A unique identifier for the DB." } } }</code></td>
+                                    <td><pre>
+                                        <code>
+                                        { 
+                                            "type": "object", "properties": 
+                                                                { "db": { "type": "string", "description": "A unique identifier for the DB." }
+                                                                } 
+                                        }</td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
