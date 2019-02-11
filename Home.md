@@ -36,8 +36,7 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td><pre>
-                                        <code>
+                                    <td><pre> <code>
 { 
    "type": "object", 
    "properties": { 
@@ -46,13 +45,16 @@ Each of the supported sup-services is described in detail below.
                        "description": "A unique identifier for the DB." 
                      }
                  } 
-}</code></pre></td>
+}
+                                    </code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td><pre>
-                                        <code>
-                                    { "db": "myPlatformData" }</code></pre></td>
+                                    <td><pre><code>
+{ 
+    "db": "myPlatformData" 
+}
+                                        </code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
