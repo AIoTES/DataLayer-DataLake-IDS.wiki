@@ -87,7 +87,11 @@ Each of the supported sup-services is described in detail below.
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>{ "message": "The database was created successfully." }</td>
+                                    <td><pre><code>
+{ 
+    "message": "The database was created successfully." 
+}
+                                    </code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -120,11 +124,30 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td>{ "type": "object", "properties": { "db": { "type": "string", "description": "The unique identifier of the DB." }, "table": { "type": "string", "description": "A unique name for the table." } } }</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "db": { 
+            "type": "string", 
+            "description": "The unique identifier of the DB." 
+        }, 
+        "table": { 
+            "type": "string", 
+            "description": "A unique name for the table." 
+        }
+    } 
+}
+                                    </code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>{ "db": "myPlatformData", "table": "table1" }</td>
+                                    <td><pre><code>
+{ 
+    db": "myPlatformData", 
+    "table": "table1"
+}
+                                    </code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -143,11 +166,26 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td>{ "type": "object", "properties": { "message": { "type": "string", "description": "A success or error message." } } }</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "message": { 
+            "type": "string", 
+            "description": "A success or error message." 
+        } 
+    } 
+}
+                                    </code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>{ "message": "The table was created successfully." }</td>
+                                    <td><pre><code>
+{ 
+    "message": 
+    "The table was created successfully." 
+}
+                                     </code></pre></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -180,7 +218,25 @@ Each of the supported sup-services is described in detail below.
                             <tbody>
                                 <tr>
                                     <td>JSON schema</td>
-                                    <td>{ "type": "object", "properties": { "db": { "type": "string", "description": "The unique identifier of the DB." }, "table": { "type": "string", "description": "The name of the table." }, "query": { "type": "string", "description": "A query to select data from the database" } } }</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "db": { 
+            "type": "string", 
+            "description": "The unique identifier of the DB." 
+        }, 
+        "table": { 
+            "type": "string", 
+            "description": "The name of the table." 
+        }, 
+        "query": { 
+            "type": "string", 
+            "description": "A query to select data from the database" 
+        } 
+    } 
+}
+                                    </code></pre></td>
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
