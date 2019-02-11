@@ -17,19 +17,25 @@ Each of the supported sup-services is described in detail below.
 
 <table>
 <thead>
-<tr>
-<th>/createDB</th>
-</tr>
+    <tr>
+        <th>/createDB</th>
+    </tr>
 </thead>
-
 <tbody>
-<tr>
-<td>Creates a new database</td>
-</tr>
+    <tr>
+        <td>Creates a new database</td>
+    </tr>
 
-<tr>
-<td>Input</td>
-</tr>
+    <tr>
+        <table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>JSON Schema</td>
+                </tr>
+            </tbody>
+        </table>
+    </tr>
 </tbody>
 </table>
 
