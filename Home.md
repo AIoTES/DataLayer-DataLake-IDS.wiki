@@ -15,9 +15,22 @@ Each of the supported sup-services is described in detail below.
 
 
 
-| /createDB |
-| -------- |
-| Creates a new database     |
-| Input    |test|
+<table>
+<thead>
+<tr>
+<th>/createDB</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Creates a new database</td>
+</tr>
+
+<tr>
+<td>Input</td>
+</tr>
+</tbody>
+</table>
 
 
