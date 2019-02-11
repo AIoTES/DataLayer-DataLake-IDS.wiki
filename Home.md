@@ -5,4 +5,6 @@ The data collected from the various IoT platforms, are stored in a distributed m
 | Attribute | Value |
 | -------- | -------- |
 | Base URL     | /independentStorage     |
+| Method     | POST     |
+| Headers      | Content-Type: application/json     |
 
