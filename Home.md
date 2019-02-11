@@ -75,4 +75,64 @@ Each of the supported sup-services is described in detail below.
 </tbody>
 </table>
 
+<table>
+<thead>
+    <tr>
+        <th>/createTable</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Creates a new table.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td>{ "type": "object", "properties": { "db": { "type": "string", "description": "The unique identifier of the DB." }, "table": { "type": "string", "description": "A unique name for the table." } } }</td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td>{ "db": "myPlatformData", "table": "table1" }</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td>{ "type": "object", "properties": { "message": { "type": "string", "description": "A success or error message." } } }</td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td>{ "message": "The table was created successfully." }</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
+
 
