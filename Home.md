@@ -287,7 +287,7 @@ Each of the supported sup-services is described in detail below.
 { 
     "platformId": "universAAL",
     "device": "http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor",
-    "observation": [{ 
+    "observation": { 
         "@graph": [{ 
             "@graph": [{ 
                 "@id": "InterIoTMsg:meta308c3987-b69e-4672-890b-3f3d6229596d", 
@@ -556,7 +556,7 @@ Each of the supported sup-services is described in detail below.
             "description": "Condition to update element." 
         }, 
         "data": { 
-            "type": "string", 
+            "type": "object", 
             "description": "The data that will be inserted" 
         } 
     } 
@@ -579,61 +579,65 @@ Each of the supported sup-services is described in detail below.
             ?d mdw:measuring ?m . } 
         FILTER(?id=11>) . 
         } ", 
-    "data": { 
-        "@graph": [
-            { 
-                "@graph": [ 
-                    { 
-                        "@id": "_:b0", 
-                        "@type": "http://www.w3.org/2006/time#TimePosition", 
-                        "http://www.w3.org/2006/time#numericPosition": { 
-                            "@type": "xsd:decimal", 
-                            "@value": "1418143893015" 
-                        } 
-                    }, { 
-                        "@id": "_:b3", 
-                        "@type": "owl:Restriction", 
-                        "owl:allValuesFrom": { 
-                            "@id": "http://ontology.universAAL.org/ PersonalHealthDevice.owl#HeartRateSensor" 
-                        }, 
-                        "owl:onProperty": {
-                            "@id": "rdf:subject"
-                        } 
-                    }, { 
-                        "@id": "ns1:hr", 
-                        "@type": [ "http://www.w3.org/ns/sosa/Result", "ns3:HeartRate" ], 
-                        "InterIoT:GOIoTP#hasValue": { 
-                            "@type": "xsd:int", 
-                            "@value": "33" 
-                        } 
-                    }, { 
-                        "@id": "ns1:pub2", 
-                        "@type": ["InterIoT:medex#Gauge", "http://www.w3.org/ns/sosa/Platform" ],
-                        "http://ontology.universAAL.org/Context.owl#hasType": { 
-                            "@id": "http://ontology.universAAL.org/Context.owl#gauge" 
-                        }, 
-                        "http://ontology.universAAL.org/Context.owl#myClassesOfEvents": { 
-                            "@id": "_:b2" 
-                        } 
-                    } ], 
-                "@id": "InterIoTMsg:payload" 
+    "data": {
+        "platformId": "universAAL",
+        "device": "http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor",
+        "observation": {
+            "@graph": [
+                { 
+                    "@graph": [ 
+                        { 
+                            "@id": "_:b0", 
+                            "@type": "http://www.w3.org/2006/time#TimePosition", 
+                            "http://www.w3.org/2006/time#numericPosition": { 
+                                "@type": "xsd:decimal", 
+                                "@value": "1418143893015" 
+                            } 
+                        }, { 
+                            "@id": "_:b3", 
+                            "@type": "owl:Restriction", 
+                            "owl:allValuesFrom": { 
+                                "@id": "http://ontology.universAAL.org/ PersonalHealthDevice.owl#HeartRateSensor" 
+                            }, 
+                            "owl:onProperty": {
+                                "@id": "rdf:subject"
+                            } 
+                        }, { 
+                            "@id": "ns1:hr", 
+                            "@type": [ "http://www.w3.org/ns/sosa/Result", "ns3:HeartRate" ], 
+                            "InterIoT:GOIoTP#hasValue": { 
+                                "@type": "xsd:int", 
+                                "@value": "33" 
+                            } 
+                        }, { 
+                            "@id": "ns1:pub2", 
+                            "@type": ["InterIoT:medex#Gauge", "http://www.w3.org/ns/sosa/Platform" ],
+                            "http://ontology.universAAL.org/Context.owl#hasType": { 
+                                "@id": "http://ontology.universAAL.org/Context.owl#gauge" 
+                            }, 
+                            "http://ontology.universAAL.org/Context.owl#myClassesOfEvents": { 
+                                "@id": "_:b2" 
+                            } 
+                        } ], 
+                    "@id": "InterIoTMsg:payload" 
+                } 
+            ], 
+            "@context": { 
+                "ns": "http://ontology.universaal.org/PhThing.owl#", 
+                "owl": "http://www.w3.org/2002/07/owl#", 
+                "InterIoTMsg": "http://inter-iot.eu/message/", 
+                "InterIoTInst": "http://inter-iot.eu/inst/", 
+                "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", 
+                "xsd": "http://www.w3.org/2001/XMLSchema#", 
+                "rdfs": "http://www.w3.org/2000/01/rdf-schema#", 
+                "InterIoT": "http://inter-iot.eu/", 
+                "ns2": "http://ontology.universaal.org/Measurement.owl#", 
+                "ns1": "http://ontology.universAAL.org/SimpleHealthclient.owl#", 
+                "ns4": "http://ontology.universAAL.org/Device.owl#", 
+                "ns3": "http://ontology.universaal.org/HealthMeasurement.owl#" 
             } 
-        ], 
-        "@context": { 
-            "ns": "http://ontology.universaal.org/PhThing.owl#", 
-            "owl": "http://www.w3.org/2002/07/owl#", 
-            "InterIoTMsg": "http://inter-iot.eu/message/", 
-            "InterIoTInst": "http://inter-iot.eu/inst/", 
-            "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", 
-            "xsd": "http://www.w3.org/2001/XMLSchema#", 
-            "rdfs": "http://www.w3.org/2000/01/rdf-schema#", 
-            "InterIoT": "http://inter-iot.eu/", 
-            "ns2": "http://ontology.universaal.org/Measurement.owl#", 
-            "ns1": "http://ontology.universAAL.org/SimpleHealthclient.owl#", 
-            "ns4": "http://ontology.universAAL.org/Device.owl#", 
-            "ns3": "http://ontology.universaal.org/HealthMeasurement.owl#" 
         } 
-    } 
+    }
 }
                                         </code></pre></td>
                                 </tr>
