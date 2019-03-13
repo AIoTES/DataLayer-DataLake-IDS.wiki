@@ -106,7 +106,7 @@ Each of the supported sup-services is described in detail below.
 <table>
 <thead>
     <tr>
-        <th>/deleteeDB</th>
+        <th>/deleteDB</th>
     </tr>
 </thead>
 <tbody>
@@ -140,7 +140,7 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON example</td>
                                     <td><pre><code>
 { 
-    db": "myPlatformData"
+    "db": "myPlatformData"
 }
                                     </code></pre></td>
                                 </tr>
@@ -177,8 +177,7 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON example</td>
                                     <td><pre><code>
 { 
-    "message": 
-    "The database was deleted successfully." 
+    "message": "The database was deleted successfully." 
 }
                                      </code></pre></td>
                                 </tr>
