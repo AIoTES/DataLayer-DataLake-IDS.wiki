@@ -106,12 +106,12 @@ Each of the supported sup-services is described in detail below.
 <table>
 <thead>
     <tr>
-        <th>/createTable</th>
+        <th>/deleteeDB</th>
     </tr>
 </thead>
 <tbody>
     <tr>
-        <td>Creates a new table.</td>
+        <td>Deletes an existing database.</td>
     </tr>
 
     <tr>
@@ -131,10 +131,6 @@ Each of the supported sup-services is described in detail below.
         "db": { 
             "type": "string", 
             "description": "The unique identifier of the DB." 
-        }, 
-        "table": { 
-            "type": "string", 
-            "description": "A unique name for the table." 
         }
     } 
 }
@@ -144,8 +140,7 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON example</td>
                                     <td><pre><code>
 { 
-    db": "myPlatformData", 
-    "table": "table1"
+    db": "myPlatformData"
 }
                                     </code></pre></td>
                                 </tr>
@@ -183,7 +178,7 @@ Each of the supported sup-services is described in detail below.
                                     <td><pre><code>
 { 
     "message": 
-    "The table was created successfully." 
+    "The database was deleted successfully." 
 }
                                      </code></pre></td>
                                 </tr>
