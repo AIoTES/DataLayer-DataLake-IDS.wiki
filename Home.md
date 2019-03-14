@@ -450,7 +450,7 @@ Each of the supported sup-services is described in detail below.
                             "@id": "ns1:hrs"
                         }, 
                         "http://www.w3.org/ns/sosa/phenomenonTime": {
-                            @id": "_:b1"
+                            "@id": "_:b1"
                         } 
                     } ], 
                 "@id": "InterIoTMsg:payload" 
