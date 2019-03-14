@@ -560,7 +560,7 @@ Each of the supported sup-services is described in detail below.
 { 
     "db": "myPlatformData", 
     "table": "table1", 
-    "query": "select * from table where device='http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor'", 
+    "query": "select * from table1 where device='http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor'", 
     "data": {
         "platformId": "universAAL",
         "device": "http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor",
