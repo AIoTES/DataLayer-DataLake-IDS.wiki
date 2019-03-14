@@ -422,7 +422,7 @@ Each of the supported sup-services is described in detail below.
                         "@type": "http://www.w3.org/2006/time#TimePosition", 
                         "http://www.w3.org/2006/time#numericPosition": { 
                             "@type": "xsd:decimal", 
-                            "@value": "1418143893015" 
+                            "@value": "1418143893015"} 
                     }, {
                         "@id": "_:b3", 
                         "@type": "owl:Restriction", 
@@ -430,7 +430,7 @@ Each of the supported sup-services is described in detail below.
                             "@id": "http://ontology.universAAL.org/ PersonalHealthDevice.owl#HeartRateSensor" 
                         }, 
                         "owl:onProperty": {
-                            @id": "rdf:subject"
+                            "@id": "rdf:subject"
                         } 
                     }, { 
                         "@id": "ns1:hr", 
