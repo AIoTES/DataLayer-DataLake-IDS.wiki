@@ -239,16 +239,7 @@ Each of the supported sup-services is described in detail below.
 { 
     "db": "myPlatformData", 
     "table": "table1", 
-    "query":  "SELECT ?d ?is ?id ?p ?idp ?dn ?m WHERE 
-                    { GRAPH <http://devices> { 
-                        ?d mdw:is ?is . 
-                        ?d mdw:id ?id .
-                        ?d mdw:belongto ?p . 
-                        ?d mdw:platformdevid ?ont . 
-                        ?d mdw:name ?dn . 
-                        ?d mdw:measuring ?m . 
-                    } FILTER(?id=11>) . 
-              }" 
+    "query":  "SELECT * from table1"
 }
                                      </code></pre></td>
                                 </tr>
@@ -569,16 +560,7 @@ Each of the supported sup-services is described in detail below.
 { 
     "db": "myPlatformData", 
     "table": "table1", 
-    "query": "SELECT ?d ?is ?id ?p ?idp ?dn ?m WHERE { 
-        GRAPH <http://devices> { 
-            ?d mdw:is ?is . 
-            ?d mdw:id ?id . 
-            ?d mdw:belongto ?p . 
-            ?d mdw:platformdevid ?ont . 
-            ?d mdw:name ?dn . 
-            ?d mdw:measuring ?m . } 
-        FILTER(?id=11>) . 
-        } ", 
+    "query": "select * from table where device='http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor'", 
     "data": {
         "platformId": "universAAL",
         "device": "http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor",
