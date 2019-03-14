@@ -670,5 +670,94 @@ Each of the supported sup-services is described in detail below.
 </tbody>
 </table>
 
+<table>
+<thead>
+    <tr>
+        <th>/delete</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Deletes data from a database.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre> <code>
+{ 
+    "type": "object", 
+    "properties": {
+        "query": { 
+            "type": "string", 
+            "description": "Condition to delete element." 
+        }
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{ 
+    "db": "myPlatformData", 
+    "table": "table1", 
+    "query": "DELETE FROM table1" 
+}
+                                        </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{
+    "type": "object",
+    "properties": {
+        "message": {
+            "type": "string",
+            "description": "A success or error message."
+        }
+    }
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{
+    "message": "Success"
+}
+                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
 
 
