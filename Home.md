@@ -264,7 +264,15 @@ Each of the supported sup-services is described in detail below.
 { 
     "type": "object", 
     "properties": { 
-        "data": { 
+        "platformId": { 
+            "type": "string", 
+            "description": "The name of the IoT platform." 
+        } 
+        "device": { 
+            "type": "string", 
+            "description": "The name of the device." 
+        } 
+        "observation": { 
             "type": "object", 
             "description": "The data obtained from the query." 
         } 
