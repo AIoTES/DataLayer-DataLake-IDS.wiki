@@ -276,7 +276,7 @@ Each of the supported sup-services is described in detail below.
                 }, 
                 "observation": { 
                     "type": "object", 
-                    "description": "The data obtained from the query." 
+                    "description": "The obtained data." 
                 } 
             } 
         
