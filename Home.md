@@ -216,17 +216,17 @@ Each of the supported sup-services is described in detail below.
 { 
     "type": "object", 
     "properties": { 
-        "platformId": { 
+        "db": { 
             "type": "string", 
-            "description": "The name of the IoT platform." 
+            "description": "The unique identifier of the DB." 
         }, 
-        "device": { 
+        "table": { 
             "type": "string", 
-            "description": "The name of the device." 
+            "description": "The name of the table." 
         }, 
         "observation": { 
-            "type": "object", 
-            "description": "The data obtained from the query." 
+            "type": "string", 
+            "description": "A query to select data from the database" 
         } 
     } 
 }
