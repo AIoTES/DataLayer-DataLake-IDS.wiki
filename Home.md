@@ -214,21 +214,25 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON schema</td>
                                     <td><pre><code>
 { 
-    "type": "object", 
-    "properties": { 
-        "db": { 
-            "type": "string", 
-            "description": "The unique identifier of the DB." 
-        }, 
-        "table": { 
-            "type": "string", 
-            "description": "The name of the table." 
-        }, 
-        "query": { 
-            "type": "string", 
-            "description": "A query to select data from the database" 
-        } 
-    } 
+    "type": "array", 
+    "items": [{ 
+            "type": "object",  
+            "properties": { 
+                "platformId": { 
+                    "type": "string", 
+                    "description": "The name of the IoT platform." 
+                }, 
+                "device": { 
+                    "type": "string", 
+                    "description": "The name of the device." 
+                }, 
+                "observation": { 
+                    "type": "object", 
+                    "description": "The data obtained from the query." 
+                } 
+            } 
+        
+    }]
 }
                                     </code></pre></td>
                                 </tr>
@@ -236,11 +240,13 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON example</td>
                                     <td>
                                     <pre><code>
-{ 
-    "db": "myPlatformData", 
-    "table": "table1", 
-    "query":  "SELECT * from table1"
-}
+[
+    { 
+        "db": "myPlatformData", 
+        "table": "table1", 
+        "query":  "SELECT * from table1"
+    }
+]
                                      </code></pre></td>
                                 </tr>
                             </tbody>
