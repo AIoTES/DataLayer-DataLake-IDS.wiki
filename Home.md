@@ -214,6 +214,54 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON schema</td>
                                     <td><pre><code>
 { 
+    "type": "object", 
+    "properties": { 
+        "platformId": { 
+            "type": "string", 
+            "description": "The name of the IoT platform." 
+        }, 
+        "device": { 
+            "type": "string", 
+            "description": "The name of the device." 
+        }, 
+        "observation": { 
+            "type": "object", 
+            "description": "The data obtained from the query." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td>
+                                    <pre><code>
+    { 
+        "db": "myPlatformData", 
+        "table": "table1", 
+        "query":  "SELECT * from table1"
+    }
+                                     </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
     "type": "array", 
     "items": [{ 
             "type": "object",  
@@ -238,57 +286,8 @@ Each of the supported sup-services is described in detail below.
                                 </tr>
                                 <tr>
                                     <td>JSON example</td>
-                                    <td>
-                                    <pre><code>
+                                    <td><pre><code>
 [
-    { 
-        "db": "myPlatformData", 
-        "table": "table1", 
-        "query":  "SELECT * from table1"
-    }
-]
-                                     </code></pre></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </td>
-                </tr>
-            </tbody>
-        </table></td>
-    </tr>
-    <tr>
-        <td><table>
-            <tbody>
-                <tr>
-                    <td>Output</td>
-                    <td>
-                        <table>
-                            <tbody>
-                                <tr>
-                                    <td>JSON schema</td>
-                                    <td><pre><code>
-{ 
-    "type": "object", 
-    "properties": { 
-        "platformId": { 
-            "type": "string", 
-            "description": "The name of the IoT platform." 
-        }, 
-        "device": { 
-            "type": "string", 
-            "description": "The name of the device." 
-        }, 
-        "observation": { 
-            "type": "object", 
-            "description": "The data obtained from the query." 
-        } 
-    } 
-}
-                                    </code></pre></td>
-                                </tr>
-                                <tr>
-                                    <td>JSON example</td>
-                                    <td><pre><code>
 { 
     "platformId": "universAAL",
     "device": "http://ontology.universAAL.org/PersonalHealthDevice.owl#HeartRateSensor",
@@ -347,6 +346,7 @@ Each of the supported sup-services is described in detail below.
         } 
     } ] 
 }
+]
                                     </code></pre></td>
                                 </tr>
                             </tbody>
