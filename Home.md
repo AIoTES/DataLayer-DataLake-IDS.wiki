@@ -10,6 +10,7 @@ The data collected from the various IoT platforms, are stored in a distributed m
 | Sub-services |  /createDB  	<br /> /deleteDB <br /> /select <br /> /insert <br /> /update <br /> /delete
 |
 
+Swagger description can be consulted at http://localhost:4567/swagger
 
 Each of the supported sup-services is described in detail below.
 
