@@ -309,7 +309,7 @@ Each of the supported sup-services is described in detail below.
                                     <td>JSON example</td>
                                     <td><pre><code>
 { 
-    "db": "database." 
+    "db": "database" 
 }
                                     </code></pre></td>
                                 </tr>
