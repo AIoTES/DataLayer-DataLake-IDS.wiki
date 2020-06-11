@@ -208,33 +208,6 @@ Each of the supported sup-services is described in detail below.
         <td><table>
             <tbody>
                 <tr>
-                    <td>Input</td>
-                    <td>
-                        <table>
-                            <tbody>
-                                <tr>
-                                    <td>JSON schema</td>
-                                    <td><pre><code>
-
-                                    </code></pre></td>
-                                </tr>
-                                <tr>
-                                    <td>JSON example</td>
-                                    <td><pre><code>
-
-                                    </code></pre></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </td>
-                </tr>
-            </tbody>
-        </table></td>
-    </tr>
-    <tr>
-        <td><table>
-            <tbody>
-                <tr>
                     <td>Output</td>
                     <td>
                         <table>
