@@ -7,7 +7,7 @@ The data collected from the various IoT platforms, are stored in a distributed m
 | Base URL     | /independentStorage     |
 | Method     | POST     |
 | Headers      | Content-Type: application/json     |
-| Sub-services |  /createDB  	<br /> /deleteDB <br /> /select <br /> /insert <br /> /update <br /> /delete
+| Sub-services |  /createDB  	<br /> /deleteDB <br /> /databases <br /> /tables <br /> /select <br /> /insert <br /> /update <br /> /delete
 |
 
 Swagger description can be consulted at http://localhost:4567/swagger
