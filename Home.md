@@ -196,7 +196,7 @@ Each of the supported sup-services is described in detail below.
 <table>
 <thead>
     <tr>
-        <th>/database</th>
+        <th>/databases</th>
     </tr>
 </thead>
 <tbody>
@@ -257,7 +257,96 @@ Each of the supported sup-services is described in detail below.
                                     <td><pre><code>
 [
     "_internal",
-    "test"
+    "database"
+]
+                                     </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+    <tr>
+        <th>/tables</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>List tables.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "db": { 
+            "type": "string", 
+            "description": "Database name." 
+        } 
+    } 
+}
+
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{ 
+    "db": "database." 
+}
+                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    "type": "array", 
+    "items": [{ 
+        "type": "string", 
+         "description": "Table name." 
+       
+    }] 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+[
+    "table1",
+    "table2"
 ]
                                      </code></pre></td>
                                 </tr>
